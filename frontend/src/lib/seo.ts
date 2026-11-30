@@ -5,14 +5,14 @@
  * robots generation. Relative OG/canonical URLs cannot be resolved reliably by
  * crawlers or social scrapers, so every SEO surface derives from here.
  *
- * Override per environment with `NEXT_PUBLIC_SITE_URL`
- * (e.g. NEXT_PUBLIC_SITE_URL=https://crm.example.com).
+ * Override per environment with `SITE_URL`
+ * (e.g. SITE_URL=https://crm.example.com).
  */
 
 const FALLBACK_SITE_URL = "https://crm-management-hju6.onrender.com";
 
 function resolveSiteUrl(): string {
-  const raw = (process.env.NEXT_PUBLIC_SITE_URL || "").trim();
+  const raw = (process.env.SITE_URL || "").trim();
   const candidate = raw || FALLBACK_SITE_URL;
   return candidate.replace(/\/+$/, "");
 }

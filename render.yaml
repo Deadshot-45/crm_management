@@ -53,8 +53,6 @@ projects:
                 sync: false
               - key: TOKEN_KEY
                 sync: false
-              - key: NEXT_PUBLIC_TOKEN_KEY
-                sync: false
               - key: JWT_EXPIRES_IN
                 sync: false
               - key: JWT_SECRET

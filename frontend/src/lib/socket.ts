@@ -26,13 +26,13 @@ let registeredToken: string | null = null;
 
 export const getSocketUrl = (): string => {
   // 1. Explicitly configured WebSocket URL (e.g. dedicated WSS gateway or CDN endpoint)
-  if (process.env.NEXT_PUBLIC_SOCKET_URL) {
-    return process.env.NEXT_PUBLIC_SOCKET_URL.trim().replace(/\/+$/, "");
+  if (process.env.SOCKET_URL) {
+    return process.env.SOCKET_URL.trim().replace(/\/+$/, "");
   }
 
   // 2. Explicitly configured backend URL override
-  if (process.env.NEXT_PUBLIC_BACKEND_URL) {
-    return process.env.NEXT_PUBLIC_BACKEND_URL.trim()
+  if (process.env.BACKEND_URL) {
+    return process.env.BACKEND_URL.trim()
       .replace(/\/api\/?$/, "")
       .replace(/\/+$/, "");
   }

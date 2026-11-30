@@ -63,7 +63,7 @@ export const loginSchema = z.object({
 
 // Helper to safely get the environment key with fallback to CRM_Management
 const getTokenKey = (): string =>
-  process.env.NEXT_PUBLIC_TOKEN_KEY || "CRM_Management";
+  process.env.TOKEN_KEY || "CRM_Management";
 
 /**
  * Authentication tokens are intentionally httpOnly and cannot be read by client code.

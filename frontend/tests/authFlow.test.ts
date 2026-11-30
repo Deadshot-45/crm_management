@@ -65,7 +65,6 @@ describe('Frontend Auth — cookie name contract', () => {
     const backendDefault = 'CRM_Management';
     const resolved =
       process.env.AUTH_COOKIE_NAME ||
-      process.env.NEXT_PUBLIC_TOKEN_KEY ||
       process.env.TOKEN_KEY ||
       backendDefault;
     assert.equal(resolved, backendDefault);

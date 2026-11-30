@@ -128,7 +128,7 @@ The frontend runs on `http://localhost:3000` by default.
 
 ### Backend (`backend/.env`)
 See [`backend/.env.example`](backend/.env.example) for the local template, and [`backend/src/config/env.ts`](backend/src/config/env.ts) for all supported variables:
-- **Server & Auth:** `PORT`, `NODE_ENV`, `CLIENT_URL`, `ALLOWED_ORIGINS`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `ACCESS_TOKEN_SECRET`, `REFRESH_TOKEN_SECRET`, `TOKEN_KEY`, `NEXT_PUBLIC_TOKEN_KEY`, `TRUST_PROXY_HOPS`
+- **Server & Auth:** `PORT`, `NODE_ENV`, `CLIENT_URL`, `ALLOWED_ORIGINS`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `ACCESS_TOKEN_SECRET`, `REFRESH_TOKEN_SECRET`, `TOKEN_KEY`, `TRUST_PROXY_HOPS`
 - **Database:** `DATABASE_URL` (pooled), `DIRECT_URL` (direct non-pooled for Prisma migrations)
 - **Redis:** `REDIS_URL` (or `REDIS_HOST`, `REDIS_PORT`, `REDIS_PASSWORD`), `REDIS_DEFAULT_TTL`, `SESSION_TTL_SECONDS`
 - **Admin Bootstrap:** `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`
@@ -136,9 +136,9 @@ See [`backend/.env.example`](backend/.env.example) for the local template, and [
 
 ### Frontend (`frontend/.env.local`)
 See [`frontend/.env.local.example`](frontend/.env.local.example):
-- `NEXT_PUBLIC_API_URL` (e.g. `http://localhost:5000/api` locally, or `/api` when using Vercel rewrites)
-- `NEXT_PUBLIC_TOKEN_KEY` (must match backend `TOKEN_KEY`, default `CRM_Management`)
-- `NEXT_PUBLIC_SITE_URL` (public frontend origin for SEO/canonical URLs)
+- `API_URL` (e.g. `http://localhost:5000/api` locally, or `/api` when using Vercel rewrites)
+- `TOKEN_KEY` (must match backend `TOKEN_KEY`, default `CRM_Management`)
+- `SITE_URL` (public frontend origin for SEO/canonical URLs)
 
 ---
 

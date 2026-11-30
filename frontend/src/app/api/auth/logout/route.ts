@@ -44,7 +44,6 @@ function getBackendOrigin(): string {
 function getAuthCookieName(): string {
   return (
     process.env.AUTH_COOKIE_NAME ||
-    process.env.NEXT_PUBLIC_TOKEN_KEY ||
     process.env.TOKEN_KEY ||
     'CRM_Management'
   );
