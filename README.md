@@ -144,7 +144,7 @@ See [`frontend/.env.local.example`](frontend/.env.local.example):
 
 ## CI/CD & GitHub Secrets
 
-The GitHub Actions workflow (`.github/workflows/ci-cd.yml`) runs **Backend CI**, **Frontend CI**, and **Deploy to Production** (on `main` pushes). Configure the following repository secrets in **GitHub → Settings → Secrets and variables → Actions**:
+The GitHub Actions workflow (`.github/workflows/ci-cd.yml`) runs **Backend CI**, **Frontend CI**, and **Deploy to Production** (on `main` pushes). Both `backend-ci` and `deploy` target the `production` GitHub Environment (**GitHub → Settings → Environments → `production`**):
 
 | Secret | Used By | Description |
 | :--- | :--- | :--- |
@@ -153,7 +153,4 @@ The GitHub Actions workflow (`.github/workflows/ci-cd.yml`) runs **Backend CI**,
 | `DB_Password` | `backend-ci` | PostgreSQL password for the CI service container |
 | `DIRECT_URL` | `backend-ci` | Direct PostgreSQL connection string used by Prisma migrations in CI |
 | `RENDER_DEPLOY_HOOK` | `deploy` | Render deploy hook URL to trigger backend deployment |
-| `VERCEL_TOKEN` | `deploy` | Vercel personal/team access token for CLI deployments |
-| `VERCEL_ORG_ID` | `deploy` | Vercel organization/team ID |
-| `VERCEL_PROJECT_ID` | `deploy` | Vercel project ID for the frontend |
-| `BACKEND_URL` | `deploy` | Deployed backend base URL injected during `vercel build` |
+| `VERCEL_DEPLOY_HOOK` | `deploy` | Vercel deploy hook URL to trigger frontend deployment |
