@@ -21,6 +21,7 @@ concurrency:
 jobs:
   backend-ci:
     name: Backend CI (Node.js, Prisma, PostgreSQL & Redis)
+    environment: production
 
     runs-on: ubuntu-latest
 
@@ -158,6 +159,7 @@ jobs:
   # ============================================================
   deploy:
     name: Deploy to Production (Render & Vercel)
+    environment: production
 
     needs:
       - backend-ci
